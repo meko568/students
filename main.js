@@ -30,7 +30,26 @@ function show(){
     first.innerHTML = "";
     second.innerHTML = "";
     third.innerHTML = "";
-
+    if (students.length === 0) {
+        first.innerHTML = `<div class="not-found">No student found</div>`;
+        second.innerHTML = `<div class="not-found">No student found</div>`;
+        third.innerHTML = `<div class="not-found">No student found</div>`;
+        
+        tableBody.innerHTML = `
+            <tr>
+                <td colspan="3" style="text-align: center; color: #888;">No students found</td>
+            </tr>
+        `;
+        
+        return;
+    }
+    if(students.length === 1){
+        second.innerHTML = `<div class="not-found">No student found</div>`;
+        third.innerHTML = `<div class="not-found">No student found</div>`;
+    }
+    if(students.length === 2){
+        third.innerHTML = `<div class="not-found">No student found</div>`;
+    }
     students.forEach((e,index) => {
         if(index === 0){
             let badgeIcon = document.createElement("div")
