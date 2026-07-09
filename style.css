@@ -254,3 +254,90 @@ button:hover {
     text-align: center;
     margin: auto 0;
 }
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+    margin: 20px auto;
+  }
+  
+  h1:hover {
+    font-size: 30px;
+  }
+
+  input {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .top-students {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .student-card {
+    width: auto;
+  }
+
+  .student-card#first,
+  .student-card#second,
+  .student-card#third {
+    order: unset;
+  }
+
+  #first .position,
+  #second .position,
+  #third .position {
+    height: auto;
+    padding: 10px 0;
+  }
+
+  #students-table, 
+  #students-table thead, 
+  #students-table tbody, 
+  #students-table th, 
+  #students-table td, 
+  #students-table tr {
+    display: block;
+  }
+
+  #students-table thead {
+    display: none;
+  }
+
+  #students-table tr {
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 10px;
+    background: var(--bg-card);
+  }
+
+  #students-table td {
+    text-align: right;
+    padding: 8px 10px;
+    border-bottom: 1px dashed var(--border-color);
+    position: relative;
+  }
+
+  #students-table td:last-child {
+    border-bottom: none;
+    text-align: center;
+  }
+
+  #students-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    font-weight: bold;
+    color: var(--text-muted);
+  }
+
+  #students-table td[colspan="3"]::before {
+    display: none;
+  }
+
+  #students-table td[colspan="3"] {
+    text-align: center;
+  }
+}

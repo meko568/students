@@ -147,7 +147,6 @@ let first = document.getElementById("first");
 let second = document.getElementById("second");
 let third = document.getElementById("third");
 let tableBody = document.getElementById("table-body")
-console.log(first)
 let students = []
 if(localStorage.getItem("students")){
     students = JSON.parse(localStorage.getItem("students"))
@@ -180,6 +179,8 @@ function add(){
         students.push({name:name.value,grade:grade.value});
         localStorage.setItem("students",JSON.stringify(students))
         show()
+        name.value = "";
+        grade.value = "";
     }
 }
 show()
