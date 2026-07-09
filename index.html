@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Students Grades</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Students Grades</h1>
+        <div class="form">
+            <div class="input">
+                <label for="name">Student Name</label>
+                <input type="text" id="name" placeholder="Enter Student Name">
+            </div>
+            <div class="input">
+                <label for="grade">Student Grade</label>
+                <input type="number" id="grade" placeholder="Enter Student Grade">
+            </div>
+            <button id="add" type="submit">Add Student</button>
+        <div class="form">
+        <div class="top-students">
+                <div class="student-card" id="second">
+
+                </div>
+                <div class="student-card" id="first">
+
+                </div>
+                <div class="student-card" id="third">
+
+                </div>
+        </div>
+        <table id="students-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Grade</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="table-body">
+                </tbody>
+        </table>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
